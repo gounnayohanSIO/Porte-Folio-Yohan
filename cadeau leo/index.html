@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Primaire Socialiste</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container" id="game-card">
+        <div class="top-bar">
+            <h1>Primaire Socialiste</h1>
+            <button id="sound-toggle" class="sound-btn" type="button" aria-pressed="false">Son : ON</button>
+        </div>
+
+        <!-- Écran de jeu -->
+        <div id="quiz-container">
+            <p id="question-counter"></p>
+            <h2 id="question-text"></h2>
+            <p id="alarm-banner" class="alarm-banner hidden" role="alert">ALERTE CONGRÈS : Mauvaise ligne idéologique !</p>
+            <div class="choices">
+                <button id="btn-0" class="choice-btn" type="button"></button>
+                <button id="btn-1" class="choice-btn" type="button"></button>
+            </div>
+        </div>
+
+        <!-- Écran de résultat final -->
+        <div id="result-container" class="hidden">
+            <h2>Résultat final</h2>
+            <img id="result-image" src="images.jfif" alt="Raphaël Glucksmann">
+            <p class="code-display">XXXX;XXXX;XXXX</p>
+            <button id="restart-btn" class="restart-btn" type="button">Recommencer le test</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
